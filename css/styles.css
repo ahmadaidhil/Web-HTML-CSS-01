@@ -1,0 +1,190 @@
+body {
+    scroll-behavior: smooth;
+}
+
+.navbar-nav {
+    display: flex;
+    gap: 32px;
+}
+
+.nav-custom {
+    text-decoration: none;
+    color: black;
+}
+
+.nav-custom:hover {
+    color: #6e56e8;
+}
+
+.nav-custom:active {
+    color: #e00000;
+}
+
+.custom-color {
+    color: color-mix(in srgb, #FF6CD6 40%, #FFBDA0 60%);
+}
+
+.btn-lg {
+    background: linear-gradient(90.55deg, #256BF4 -13.39%, #3AC1DE 99.74%);
+    width: 10rem;
+    font-weight: 600;
+    font-size: medium;
+    border-radius: 50px;
+    border: none;
+}
+
+#username {
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+.card-dark {
+    background-color: #3E6296;
+    color: white;
+    border-radius: 16px;
+    padding: 1.5rem;
+    border: none;
+}
+
+.card-dark img {
+    width: 3rem;
+    /* 1 rem = 16px */
+    height: 3rem;
+    /* 1 rem = 16px */
+    margin-bottom: 3rem;
+}
+
+.btn-lg:hover {
+    background: linear-gradient(90.55deg, #ffa7b1 -13.39%, #FF7686 99.74%);
+    transition: 0.5s;
+}
+
+.card-dark:hover {
+    background: linear-gradient(180deg, #FF7686 0%, #D72F93 100%);
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+
+.card {
+    text-align: center;
+    border: none;
+}
+
+.card_banner {
+    background: #1D3457;
+}
+
+.card_detail {
+    padding: 1rem;
+    background: #A5CAFF33;
+    position: relative;
+}
+
+.card_btn {
+    position: absolute;
+    left: 4.5rem;
+}
+
+.card_user {
+    margin-top: -3rem;
+}
+
+.card_desk {
+    margin-top: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+#hero{
+    scroll-margin-top: 100px;
+}
+
+#experience,
+#design,
+#code,
+#project,
+#connect {
+    scroll-margin-top: 100px;
+    margin-top: 8rem;
+    margin-bottom: 5rem;
+}
+
+.project-group {
+    width: 70%;
+    margin: auto;
+}
+
+.project-detail {
+    margin: 2rem;
+}
+
+.project-detail h3 {
+    font-weight: 600;
+    color: color-mix(in srgb, #256BF4 30%, #3AC1DE 70%);
+}
+
+.connect-card {
+    background: #A5CAFF33;
+    padding: 1.5rem;
+    border-radius: 20px;
+}
+
+.connect-card h3 {
+    margin-top: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+
+/* Responsive Design */
+@media (min-width: 768px) {
+    /* Tampilan Desktop */
+
+
+}
+
+@media (max-width: 768px) {
+    /* Tampilan Mobile */
+    #hero{
+        margin-top: 1rem;
+    }
+
+    .navbar-collapse {
+        margin-bottom: 20px;
+        margin-top: 20px;
+    }
+
+    .card-dark {
+        margin-bottom: 1rem;
+    }
+
+    .card-dark:hover {
+        background: linear-gradient(180deg, #FF7686 0%, #D72F93 100%);
+        transform: scale(0.95);
+        transition: 0.3s;
+    }
+
+    #design .card {
+        margin-bottom: 2.5rem;
+    }
+
+    .card_btn {
+        left: 9rem;
+    }
+
+    #code .card {
+        margin-bottom: 2.5rem;
+    }
+
+    .project-group {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .connect-group {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .connect-card{
+        margin-bottom: 1rem;
+    }
+}
